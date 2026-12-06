@@ -28,7 +28,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ status, can, onClo
 
   return (
     <Modal.Backdrop variant="blur" className="bg-linear-to-t from-(--background)/85 via-(--background)/40 to-transparent" isOpen={settingsOpen} onOpenChange={(v) => !v && onClose()}>
-      <Modal.Container size="cover" scroll="outside">
+      <Modal.Container size="cover" scroll="inside">
         <Modal.Dialog className="p-10 dialog-surface-alt">
           <Modal.CloseTrigger />
           <Modal.Header>
@@ -52,8 +52,11 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ status, can, onClo
             </div>
           </Modal.Header>
 
-          {/* Body scrolls; form fills it with its own internal tab scroll */}
-          <Modal.Body className="flex flex-col overflow-y-auto h-[80vh] min-h-0 pr-1">
+          {/* Dialog is pinned to the viewport (scroll="inside"); the body is the
+              only scroller, so the footer stays visible. A fixed h-[80vh] here
+              made the dialog taller than the screen once HeroUI 3.2.7 moved
+              outside-scroll to the backdrop. */}
+          <Modal.Body className="flex flex-col flex-1 min-h-0 overflow-y-auto pr-1">
             {settingsOpen && (
               <GlobalSettingsForm
                 saveRef={formSaveRef}

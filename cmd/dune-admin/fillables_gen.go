@@ -10,6 +10,8 @@ var waterFillableTemplates = []string{
 	"combat_nati_fremenexile04_top",
 	"decajon",
 	"dewpack",
+	"explorationsuit_choam_06_top",
+	"explorationsuit_choam_06_unique_top",
 	"highcapacityliterjon",
 	"highcapacityliterjon_02",
 	"highcapacityliterjon_03",

@@ -12,6 +12,48 @@
     "DA_FQ_ClimbTheRanks.PoisonedSpice_Harkonnen.LeverageYourFindings.ReturnToVonKonig": [
       "Contract.Tracking.FactionStory.CanBeAmbushedBySponsor"
     ],
+    "DA_FQ_ClimbTheRanks.Rank10_PolarCap_Atreides.FindFaceDancer_Atreides.AskAround_Atreides": [
+      "Journey.Faction.PolarCap.CanPickupNote"
+    ],
+    "DA_FQ_ClimbTheRanks.Rank10_PolarCap_Atreides.FindFaceDancer_Atreides.ExploreShipwreck_Atreides": [
+      "Journey.PolarCap.Faction.HideoutNoteUnlocked"
+    ],
+    "DA_FQ_ClimbTheRanks.Rank10_PolarCap_Atreides.FindFaceDancer_Atreides.FollowTrail_Atreides": [
+      "Journey.Faction.PolarCap.CanScanNote"
+    ],
+    "DA_FQ_ClimbTheRanks.Rank10_PolarCap_Atreides.FindFaceDancer_Atreides.TalkToIntermediary_Atreides": [
+      "Journey.PolarCap.Faction.ShowTleilaxuNote"
+    ],
+    "DA_FQ_ClimbTheRanks.Rank10_PolarCap_Atreides.GetCall_Atreides.ReachBase_Atreides": [
+      "DialogueFlags.Factions.CannotBetray"
+    ],
+    "DA_FQ_ClimbTheRanks.Rank10_PolarCap_Atreides.RecoverSpice_Atreides.ExploreMansion_Atreides": [
+      "Journey.PolarCap.Faction.ShowTleilaxuNote"
+    ],
+    "DA_FQ_ClimbTheRanks.Rank10_PolarCap_Atreides.RecoverSpice_Atreides.FindCave_Atreides": [
+      "Journey.PolarCap.Faction.Interact.CanListenShigawire"
+    ],
+    "DA_FQ_ClimbTheRanks.Rank10_PolarCap_Harkonnen.FindFaceDancer_Harkonnen.AskAround_Harkonnen": [
+      "Journey.Faction.PolarCap.CanPickupNote"
+    ],
+    "DA_FQ_ClimbTheRanks.Rank10_PolarCap_Harkonnen.FindFaceDancer_Harkonnen.ExploreShipwreck_Harkonnen": [
+      "Journey.PolarCap.Faction.HideoutNoteUnlocked"
+    ],
+    "DA_FQ_ClimbTheRanks.Rank10_PolarCap_Harkonnen.FindFaceDancer_Harkonnen.FollowTrail_Harkonnen": [
+      "Journey.Faction.PolarCap.CanScanNote"
+    ],
+    "DA_FQ_ClimbTheRanks.Rank10_PolarCap_Harkonnen.FindFaceDancer_Harkonnen.TalkToIntermediary_Harkonnen": [
+      "Journey.PolarCap.Faction.ShowTleilaxuNote"
+    ],
+    "DA_FQ_ClimbTheRanks.Rank10_PolarCap_Harkonnen.GetCall_Harkonnen.ReachBase_Harkonnen": [
+      "DialogueFlags.Factions.CannotBetray"
+    ],
+    "DA_FQ_ClimbTheRanks.Rank10_PolarCap_Harkonnen.RecoverSpice_Harkonnen.ExploreMansion_Harkonnen": [
+      "Journey.PolarCap.Faction.ShowTleilaxuNote"
+    ],
+    "DA_FQ_ClimbTheRanks.Rank10_PolarCap_Harkonnen.RecoverSpice_Harkonnen.FindCave_Harkonnen": [
+      "Journey.PolarCap.Faction.Interact.CanListenShigawire"
+    ],
     "DA_FQ_ClimbTheRanks.Rank5To20.MeetSponsor.TalkToSponsor": [
       "DialogueFlags.Factions.CannotBetray"
     ],
@@ -26,6 +68,18 @@
     ],
     "DA_FQ_ClimbTheRanks.TransitionToCh3_Hark.TheCall.AnswerTheCall": [
       "DialogueFlags.Factions.CannotBetray"
+    ],
+    "DA_LDR_Combat_ClearTheRun.Neutralize the first camp": [
+      "Contract.Target.Interaction.Landsraad.ClearTheRun.SecondCampAmbush"
+    ],
+    "DA_LDR_Combat_ClearTheRun.Neutralize the second camp": [
+      "Contract.Target.Interaction.Landsraad.ClearTheRun.ThirdCampAmbush"
+    ],
+    "DA_LDR_Combat_ClearTheRun.Travel to the Smuggler's Run from the Overland map": [
+      "Contract.Target.Interaction.Landsraad.ClearTheRun.FirstCampAmbush"
+    ],
+    "DA_LDR_Combat_EnvironmentalControl.TestingArea.SearchForStims": [
+      "Contract.Target.Interaction.Landsraad.EnvironmentalControl.CanReadDoctorsNote"
     ],
     "DA_LDR_Combat_FalseFlagStrike_01.Neutralize the camp on the heights": [
       "Contract.Target.Interaction.Landsraad.ErythriteCave.CanPickUpMiniBoss2Item"
@@ -69,6 +123,16 @@
     ],
     "DA_LDR_Crafting_RareMetals.Extracting the Essence.Reach the Field Research Office": [
       "Contract.Target.Interaction.Landsraad.RareMetals.CanReadFieldResearchNotes"
+    ],
+    "DA_LDR_Exploration_SampleRecovery.Recover the final sample container.Investigate the opened container": [
+      "Contract.Location.Landsraad.SampleRecovery.CanScanForTracks"
+    ],
+    "DA_LDR_Exploration_SignalInstability.Recover the package.Search the cave": [
+      "Contract.Target.Interaction.Landsraad.PolarCap.CanScanExplodedCrate"
+    ],
+    "DA_LDR_Exploration_SignalInstability.Trace the missing shipment.Reach the crew's last known position": [
+      "Contract.Target.Interaction.Landsraad.PolarCap.WreckFootprints",
+      "Contract.Target.Interaction.Landsraad.PolarCap.CanScanWreck"
     ],
     "DA_LDR_Gathering_FieldOfFlowers_01.TravelTo": [
       "Contract.Location.Landsraad.LifecycleofCacti.Step2"
@@ -339,6 +403,79 @@
     ],
     "DA_MQ_TheGreatConventionPt2.TheArtOfKanly5.Task4Intro": [
       "Journey.Chapter3.ArtOfKanly.Task4.Progression.Unlocked"
+    ],
+    "DA_MQ_TheGreatConventionPt3": [
+      "Journey.Chapter4.Progression.Completed",
+      "Journey.Chapter4.Progression.Awakened"
+    ],
+    "DA_MQ_TheGreatConventionPt3.DangerousAllies": [
+      "Journey.Chapter4.DangerousAllies.Progression.Completed"
+    ],
+    "DA_MQ_TheGreatConventionPt3.DangerousAllies.SpeakWithStabanTuek.TravelToBase": [
+      "Journey.Chapter4.DangerousAllies.Progression.Part1Complete",
+      "Journey.Chapter4.DangerousAllies.Events.StabanAnnouncement_1",
+      "Journey.Chapter4.DangerousAllies.Events.StabanAnnouncement_2",
+      "Journey.Chapter4.DangerousAllies.Events.StabanAnnouncement_3"
+    ],
+    "DA_MQ_TheGreatConventionPt3.DangerousAllies.StartDangerousAllies.MeetEsmar": [
+      "Journey.Chapter4.DangerousAllies.Progression.Unlocked"
+    ],
+    "DA_MQ_TheGreatConventionPt3.FourtyFears.Awakening.Awaken": [
+      "Journey.Chapter4.Progression.Awakened"
+    ],
+    "DA_SQ_WaterWars": [
+      "Journey.WaterWars.Completed"
+    ],
+    "DA_SQ_WaterWars.FirstContact.FindHelp.TalkToVendor": [
+      "Journey.WaterWars.FabricatorUnlocked"
+    ],
+    "DA_SQ_WaterWars.FirstContact.ReachTradepost.Get out of the cave": [
+      "Journey.WaterWars.Intro.FindExit.Completed"
+    ],
+    "DA_SQ_WaterWars.FirstContact.ReachTradepost.StayWarm": [
+      "Journey.WaterWars.Tradepost.IntroCine"
+    ],
+    "DA_SQ_WaterWars.GainAccess.GetMission.MeetPilot": [
+      "Journey.WaterWars.NPC.BewtGuard.TPInvisible"
+    ],
+    "DA_SQ_WaterWars.NoMansLand.LuvennesCamp.GoToWreck": [
+      "Journey.WaterWars.NPC.Rami.ShipwreckVisible"
+    ],
+    "DA_SQ_WaterWars.PreludeToWaterWars.ANewMission.1": [
+      "Journey.WaterWars.ContractAvailable"
+    ],
+    "DA_SQ_WaterWars.PreludeToWaterWars.ANewMission.MeetElara": [
+      "Journey.WaterWars.NPC.ClairbyPC.Visible",
+      "Journey.WaterWars.Intro.CrashCinematic",
+      "Journey.WaterWars.NPC.ClairbyHB.Visible",
+      "Journey.WaterWars.NPC.Rami.TPInvisible"
+    ],
+    "DA_SQ_WaterWars.TheCrash.CrashSite.GoToCrashSite": [
+      "Journey.WaterWars.Crashsite.CluesVisible"
+    ],
+    "DA_SQ_WaterWars.TheCrash.CrashSite.TalkToTekna": [
+      "Journey.WaterWars.Shipwreck.Completed"
+    ],
+    "DA_SQ_WaterWars.TheFacility.GoDeeper.EnterFacility": [
+      "Journey.WaterWars.NPC.EsopeFacility.Visible",
+      "Journey.WaterWars.Facility.BrokenDoors",
+      "Journey.WaterWars.Facility.Active"
+    ],
+    "DA_SQ_WaterWars.TheFacility.StopLingar.TransmitterChoice": [
+      "Journey.FacilityDungeon.Progression.TriggerEndCinematic"
+    ],
+    "DA_SQ_WaterWars.TheMansion.Infiltrate.GetKey": [
+      "Journey.WaterWars.LingarsOffice.ShowItems"
+    ],
+    "DA_SQ_WaterWars.TheMansion.Infiltrate.GoToMansion": [
+      "Journey.WaterWars.LingarsOffice.NeedPentaKey"
+    ],
+    "DA_SQ_WaterWars.TheMansion.Infiltrate.LingarTrigger": [
+      "Journey.WaterWars.NPC.MelenaBewt.Visible",
+      "Journey.WaterWars.BewtMansion.LuvenneCellVisible"
+    ],
+    "DA_SQ_WaterWars.TheMansion.Jailbreak.TalkToMelena": [
+      "Journey.WaterWars.BewtMansion.LookingForLuvenne"
     ]
   },
   "contract_tags": {
@@ -369,6 +506,9 @@
     ],
     "DA_CT_Arrakeen_SocialHub_Scandal_01": [
       "Contract.Tracking.Completed.Arakeen_SocialHub_Scandal_01"
+    ],
+    "DA_CT_Chapter3_DeliverSpiceToElara": [
+      "Contract.Tracking.Completed.Elara.DeliveredSpiceBribe"
     ],
     "DA_CT_DLC_B1C2_Journey4_EcolabA": [
       "Contract.Tracking.Completed.MTX.Ch1.Journey4-A.Completed"
@@ -606,6 +746,64 @@
     "DA_CT_Fac_Hark_Rank20": [
       "Contract.Tracking.Completed.Fac_Hark_Rank20"
     ],
+    "DA_CT_Halloween_Day01": [
+      "Contract.Tracking.Completed.Halloween_Day01"
+    ],
+    "DA_CT_Halloween_Day02": [
+      "Contract.Tracking.Completed.Halloween_Day02"
+    ],
+    "DA_CT_Halloween_Day03": [
+      "Contract.Tracking.Completed.Halloween_Day03"
+    ],
+    "DA_CT_Halloween_Day04": [
+      "Contract.Tracking.Completed.Halloween_Day04"
+    ],
+    "DA_CT_Halloween_Day05": [
+      "Contract.Tracking.Completed.Halloween_Day05"
+    ],
+    "DA_CT_Halloween_Day06": [
+      "Contract.Tracking.Completed.Halloween_Day06"
+    ],
+    "DA_CT_Halloween_Day07": [
+      "Contract.Tracking.Completed.Halloween_Day07"
+    ],
+    "DA_CT_Halloween_Day08": [
+      "Contract.Tracking.Completed.Halloween_Day08",
+      "Contract.Tracking.Halloween.DailiesCompleted"
+    ],
+    "DA_CT_Halloween_Day09": [
+      "Contract.Tracking.Completed.Halloween_Day09"
+    ],
+    "DA_CT_Halloween_Day10": [
+      "Contract.Tracking.Completed.Halloween_Day10"
+    ],
+    "DA_CT_Halloween_Week1_01": [
+      "Contract.Tracking.Completed.Halloween_Week1_01"
+    ],
+    "DA_CT_Halloween_Week1_02": [
+      "Contract.Tracking.Completed.Halloween_week1_02"
+    ],
+    "DA_CT_Halloween_Week1_03": [
+      "Contract.Tracking.Completed.Halloween_Week1_03"
+    ],
+    "DA_CT_Halloween_Week2_01": [
+      "Contract.Tracking.Completed.Halloween_Week2_01"
+    ],
+    "DA_CT_Halloween_Week2_01_Funnel": [
+      "Contract.Tracking.Completed.Halloween_Week2_01_Funnel"
+    ],
+    "DA_CT_Halloween_Week2_02": [
+      "Contract.Tracking.Completed.Halloween_Week2_02"
+    ],
+    "DA_CT_Halloween_Week3_01": [
+      "Contract.Tracking.Completed.Halloween_Week3_01"
+    ],
+    "DA_CT_Halloween_Week3_01_Funnel": [
+      "Contract.Tracking.Completed.Halloween_Week3_01_Funnel"
+    ],
+    "DA_CT_Halloween_Week3_02": [
+      "Contract.Tracking.Completed.Halloween_Week3_02"
+    ],
     "DA_CT_HarkoVillage_Misc1_01": [
       "Contract.Tracking.Completed.HarkoVillage_Misc1_01"
     ],
@@ -662,6 +860,82 @@
     ],
     "DA_CT_MTX_Ch1_Journey3_LostLab": [
       "Contract.Tracking.Completed.MTX.Ch1.Journey3.Completed"
+    ],
+    "DA_CT_PolarCap_CairnHouse_1": [
+      "Contract.Tracking.Completed.PolarCap_CairnHouse_1"
+    ],
+    "DA_CT_PolarCap_CairnHouse_2": [
+      "Contract.Tracking.Completed.PolarCap_CairnHouse_2"
+    ],
+    "DA_CT_PolarCap_Chingo1_BareShelves": [
+      "Contract.Tracking.Completed.PolarCap_Chingo1_BareShelves"
+    ],
+    "DA_CT_PolarCap_Chingo2_Grounded": [
+      "Contract.Tracking.Completed.PolarCap_Chingo2_Grounded"
+    ],
+    "DA_CT_PolarCap_Chingo3_HiredHands": [
+      "Contract.Tracking.Completed.PolarCap_Chingo3_HiredHands"
+    ],
+    "DA_CT_PolarCap_Chingo4_ListeningPost": [
+      "Contract.Tracking.Completed.PolarCap_Chingo4_ListeningPost"
+    ],
+    "DA_CT_PolarCap_Chingo5_IceMining": [
+      "Contract.Tracking.Completed.PolarCap_Chingo5_IceMining"
+    ],
+    "DA_CT_PolarCap_Cyro_KillCaptainOfTheGuard": [
+      "Contract.Tracking.Completed.PolarCap_Cyro_KillCaptainOfTheGuard"
+    ],
+    "DA_CT_PolarCap_Esope_1_PriceOfFreedom": [
+      "Contract.Tracking.Completed.PolarCap_Esope_1_PriceOfFreedom"
+    ],
+    "DA_CT_PolarCap_Esope_1_PriceOfFreedom_KillEmersyn": [
+      "Contract.Tracking.Completed.PolarCap_Esope_1_PriceOfFreedom_KillEmersyn"
+    ],
+    "DA_CT_PolarCap_Esope_1_PriceOfFreedom_KillJustinia": [
+      "Contract.Tracking.Completed.PolarCap_Esope_1_PriceOfFreedom_KillJustinia"
+    ],
+    "DA_CT_PolarCap_Esope_1_PriceOfFreedom_KillRashida": [
+      "Contract.Tracking.Completed.PolarCap_Esope_1_PriceOfFreedom_KillRashida"
+    ],
+    "DA_CT_PolarCap_Esope_1_PriceOfFreedom_KillWijs": [
+      "Contract.Tracking.Completed.PolarCap_Esope_1_PriceOfFreedom_KillWijs"
+    ],
+    "DA_CT_PolarCap_Esope_2_PriceOfFreedom_Betrayal": [
+      "Contract.Tracking.Completed.PolarCap_Esope_2_PriceOfFreedom_Betrayal"
+    ],
+    "DA_CT_PolarCap_Funnel_ElaraWaterWars": [
+      "Contract.Tracking.Completed.PolarCap_Funnel_ElaraWaterWars"
+    ],
+    "DA_CT_PolarCap_GlasshouseAnnex_1": [
+      "Contract.Tracking.Completed.PolarCap_GlasshouseAnnex_1"
+    ],
+    "DA_CT_PolarCap_KulonWrangler_1_MissingKulons": [
+      "Contract.Tracking.Completed.PolarCap_KulonWrangler_1_MissingKulons"
+    ],
+    "DA_CT_PolarCap_QuietusHouse_1": [
+      "Contract.Tracking.Completed.PolarCap_QuietusHouse_1"
+    ],
+    "DA_CT_PolarCap_RamiAtonement": [
+      "Contract.Tracking.Completed.PolarCap_RamiAtonement",
+      "Journey.WaterWars.NPC.Rami.TPInvisible"
+    ],
+    "DA_CT_PolarCap_Tekna_1_RetreiveBody": [
+      "Contract.Tracking.Completed.PolarCap_Tekna_1_RetreiveBody"
+    ],
+    "DA_CT_PolarCap_Tekna_2_ProperBurial": [
+      "Contract.Tracking.Completed.PolarCap_Tekna_2_ProperBurial"
+    ],
+    "DA_CT_PolarCap_UnderGround1_SuppliesShortage": [
+      "Contract.Tracking.Completed.PolarCap_UnderGround1_SuppliesShortage"
+    ],
+    "DA_CT_PolarCap_Underground2_ResourceDelivery": [
+      "Contract.Tracking.Completed.PolarCap_UnderGround2_ResourceDelivery"
+    ],
+    "DA_CT_PolarCap_Underground3_ReadyToMove": [
+      "Contract.Tracking.Completed.PolarCap_UnderGround3_ReadyToMove"
+    ],
+    "DA_CT_PolarCap_Underground4_Safety": [
+      "Contract.Tracking.Completed.PolarCap_UnderGround4_Safety"
     ],
     "DA_CT_Survival1_Deserters1_01": [
       "Contract.Tracking.Completed.Deserters1_Contract1"
@@ -861,6 +1135,9 @@
     "DA_CT_Survival1_Kirab1_04": [
       "Contract.Tracking.Completed.Kirab1_Contract4"
     ],
+    "DA_CT_Survival1_Kirab1_05": [
+      "Contract.Tracking.Completed.Kirab1_Contract5"
+    ],
     "DA_CT_Survival1_Kirab2_01": [
       "Contract.Tracking.Completed.Kirab2.Contract1"
     ],
@@ -1039,6 +1316,9 @@
       "DialogueFlags.Contracts.BeneGesseritT1Complete",
       "Contract.Tracking.Completed.Trainer_BeneGesserit1_01"
     ],
+    "DA_CT_Trainer_BeneGesserit1_Funnel_01": [
+      "Contract.Tracking.Completed.BeneGesseritFunnel1"
+    ],
     "DA_CT_Trainer_BeneGesserit2_01": [
       "Contract.Tracking.Completed.AdvancedBeneGesseritTrainer.Contract1"
     ],
@@ -1057,6 +1337,9 @@
     "DA_CT_Trainer_Mentat1_01": [
       "DialogueFlags.Contracts.MentatT1Complete",
       "Contract.Tracking.Completed.Trainer_Mentat1_01"
+    ],
+    "DA_CT_Trainer_Mentat1_Funnel_01": [
+      "Contract.Tracking.Completed.MentatFunnel1"
     ],
     "DA_CT_Trainer_Mentat2_01": [
       "Contract.Tracking.Completed.ZaynDeWitte.Contract1"
@@ -1088,27 +1371,34 @@
     ],
     "DA_CT_Trainer_Planetologist1_01": [
       "DialogueFlags.Contracts.PlanetologistT1Complete",
-      "Contract.Tracking.Completed.Trainer_Planetologist1_01"
+      "Contract.Tracking.Completed.Trainer_Planetologist1_01",
+      "DialogueFlags.Contracts.DerekChinara.Visibility.InvisibleInCamp"
     ],
     "DA_CT_Trainer_Planetologist1_01A": [
       "Contract.Tracking.Completed.Planetologist1A"
+    ],
+    "DA_CT_Trainer_Planetologist1_Funnel_01": [
+      "Contract.Tracking.Completed.PlanetologistFunnel1"
     ],
     "DA_CT_Trainer_Planetologist2_01": [
       "Contract.Tracking.Completed.AdvancedPlanetologistTrainer.Contract1"
     ],
     "DA_CT_Trainer_Planetologist2_02A": [
-      "Contract.Tracking.Completed.AdvancedPlanetologistTrainer.Contract2"
+      "Contract.Tracking.Completed.AdvancedPlanetologistTrainer.Contract2",
+      "DialogueFlags.Contracts.DerekChinara.Visibility.InvisibleInCamp"
     ],
     "DA_CT_Trainer_Planetologist2_03A": [
       "Contract.Tracking.Completed.AdvancedPlanetologistTrainer.Contract3"
     ],
     "DA_CT_Trainer_Planetologist2_04_Atre": [
       "Contract.Tracking.Completed.AdvancedPlanetologistTrainer.Contract4Atre",
-      "Contract.Target.Dialogue.DerekChinara.AdvancedContract4.EitherContractComplete"
+      "Contract.Target.Dialogue.DerekChinara.AdvancedContract4.EitherContractComplete",
+      "DialogueFlags.Contracts.DerekChinara.Visibility.InvisibleInCamp"
     ],
     "DA_CT_Trainer_Planetologist2_04_Hark": [
       "Contract.Tracking.Completed.AdvancedPlanetologistTrainer.Contract4Hark",
-      "Contract.Target.Dialogue.DerekChinara.AdvancedContract4.EitherContractComplete"
+      "Contract.Target.Dialogue.DerekChinara.AdvancedContract4.EitherContractComplete",
+      "DialogueFlags.Contracts.DerekChinara.Visibility.InvisibleInCamp"
     ],
     "DA_CT_Trainer_Planetologist2_05A": [
       "Contract.Tracking.Completed.AdvancedPlanetologistTrainer.Contract5"
@@ -1122,9 +1412,27 @@
     "DA_CT_Trainer_Planetologist2_08": [
       "Contract.Tracking.Completed.AdvancedPlanetologistTrainer.Contract8"
     ],
+    "DA_CT_Trainer_Planetologist2_Funnel_01": [
+      "Contract.Tracking.Completed.PlanetologistFunnel2_01"
+    ],
+    "DA_CT_Trainer_Planetologist2_Funnel_02": [
+      "Contract.Tracking.Completed.PlanetologistFunnel2_02"
+    ],
+    "DA_CT_Trainer_Planetologist2_Funnel_03": [
+      "Contract.Tracking.Completed.PlanetologistFunnel2_03"
+    ],
+    "DA_CT_Trainer_Planetologist2_Funnel_04": [
+      "Contract.Tracking.Completed.PlanetologistFunnel2_04"
+    ],
+    "DA_CT_Trainer_Planetologist2_Funnel_05": [
+      "Contract.Tracking.Completed.PlanetologistFunnel2_05"
+    ],
     "DA_CT_Trainer_Swordmaster1_01": [
       "DialogueFlags.Contracts.SwordmasterT1Complete",
       "Contract.Tracking.Completed.Trainer_Swordmaster1_01"
+    ],
+    "DA_CT_Trainer_Swordmaster1_Funnel_01": [
+      "Contract.Tracking.Completed.SwordmasterFunnel1"
     ],
     "DA_CT_Trainer_Swordmaster2_01": [
       "Contract.Tracking.Completed.SeronVarlin.Contract1"
@@ -1155,6 +1463,9 @@
       "DialogueFlags.Contracts.TrooperT1Complete",
       "Contract.Tracking.Completed.Trainer_Trooper1_01A"
     ],
+    "DA_CT_Trainer_Trooper1_Funnel_01": [
+      "Contract.Tracking.Completed.TrooperFunnel1"
+    ],
     "DA_CT_Trainer_Trooper2_01": [
       "Contract.Tracking.Completed.KaraValk.Contract1"
     ],
@@ -1184,6 +1495,7 @@
     "Arrakeen_Recustomizer_01": "DA_CT_Arrakeen_Recustomizer_01",
     "Arrakeen_Recustomizer_02": "DA_CT_Arrakeen_Recustomizer_02",
     "Arrakeen_SocialHub_Scandal_01": "DA_CT_Arrakeen_SocialHub_Scandal_01",
+    "Chapter3_DeliverSpiceToElara": "DA_CT_Chapter3_DeliverSpiceToElara",
     "DLC_B1C2_Journey4_EcolabA": "DA_CT_DLC_B1C2_Journey4_EcolabA",
     "DLC_B1C2_Journey4_EcolabB": "DA_CT_DLC_B1C2_Journey4_EcolabB",
     "Fac_Atre_Rank00_02_FacFunnel": "DA_CT_Fac_Atre_Rank00_02_FacFunnel",
@@ -1248,6 +1560,25 @@
     "Fac_Hark_Rank04_06_TaintedSpice": "DA_CT_Fac_Hark_Rank04_06_TaintedSpice",
     "Fac_Hark_Rank04_BetrayalThufir": "DA_CT_Fac_Hark_Rank04_BetrayalThufir",
     "Fac_Hark_Rank20": "DA_CT_Fac_Hark_Rank20",
+    "Halloween_Day01": "DA_CT_Halloween_Day01",
+    "Halloween_Day02": "DA_CT_Halloween_Day02",
+    "Halloween_Day03": "DA_CT_Halloween_Day03",
+    "Halloween_Day04": "DA_CT_Halloween_Day04",
+    "Halloween_Day05": "DA_CT_Halloween_Day05",
+    "Halloween_Day06": "DA_CT_Halloween_Day06",
+    "Halloween_Day07": "DA_CT_Halloween_Day07",
+    "Halloween_Day08": "DA_CT_Halloween_Day08",
+    "Halloween_Day09": "DA_CT_Halloween_Day09",
+    "Halloween_Day10": "DA_CT_Halloween_Day10",
+    "Halloween_Week1_01": "DA_CT_Halloween_Week1_01",
+    "Halloween_Week1_02": "DA_CT_Halloween_Week1_02",
+    "Halloween_Week1_03": "DA_CT_Halloween_Week1_03",
+    "Halloween_Week2_01": "DA_CT_Halloween_Week2_01",
+    "Halloween_Week2_01_Funnel": "DA_CT_Halloween_Week2_01_Funnel",
+    "Halloween_Week2_02": "DA_CT_Halloween_Week2_02",
+    "Halloween_Week3_01": "DA_CT_Halloween_Week3_01",
+    "Halloween_Week3_01_Funnel": "DA_CT_Halloween_Week3_01_Funnel",
+    "Halloween_Week3_02": "DA_CT_Halloween_Week3_02",
     "HarkoVillage_Misc1_01": "DA_CT_HarkoVillage_Misc1_01",
     "HarkoVillage_Recustomizer_01": "DA_CT_HarkoVillage_Recustomizer_01",
     "Harko_Intrigue_01": "DA_CT_Harko_Intrigue_01",
@@ -1267,6 +1598,31 @@
     "MTX_Ch1_Journey1_StrandedDunemenFinal": "DA_CT_MTX_Ch1_Journey1_StrandedDunemenFinal",
     "MTX_Ch1_Journey2_ScavengingLead": "DA_CT_MTX_Ch1_Journey2_ScavengingLead",
     "MTX_Ch1_Journey3_LostLab": "DA_CT_MTX_Ch1_Journey3_LostLab",
+    "PolarCap_CairnHouse_1": "DA_CT_PolarCap_CairnHouse_1",
+    "PolarCap_CairnHouse_2": "DA_CT_PolarCap_CairnHouse_2",
+    "PolarCap_Chingo1_BareShelves": "DA_CT_PolarCap_Chingo1_BareShelves",
+    "PolarCap_Chingo2_Grounded": "DA_CT_PolarCap_Chingo2_Grounded",
+    "PolarCap_Chingo3_HiredHands": "DA_CT_PolarCap_Chingo3_HiredHands",
+    "PolarCap_Chingo4_ListeningPost": "DA_CT_PolarCap_Chingo4_ListeningPost",
+    "PolarCap_Chingo5_IceMining": "DA_CT_PolarCap_Chingo5_IceMining",
+    "PolarCap_Cyro_KillCaptainOfTheGuard": "DA_CT_PolarCap_Cyro_KillCaptainOfTheGuard",
+    "PolarCap_Esope_1_PriceOfFreedom": "DA_CT_PolarCap_Esope_1_PriceOfFreedom",
+    "PolarCap_Esope_1_PriceOfFreedom_KillEmersyn": "DA_CT_PolarCap_Esope_1_PriceOfFreedom_KillEmersyn",
+    "PolarCap_Esope_1_PriceOfFreedom_KillJustinia": "DA_CT_PolarCap_Esope_1_PriceOfFreedom_KillJustinia",
+    "PolarCap_Esope_1_PriceOfFreedom_KillRashida": "DA_CT_PolarCap_Esope_1_PriceOfFreedom_KillRashida",
+    "PolarCap_Esope_1_PriceOfFreedom_KillWijs": "DA_CT_PolarCap_Esope_1_PriceOfFreedom_KillWijs",
+    "PolarCap_Esope_2_PriceOfFreedom_Betrayal": "DA_CT_PolarCap_Esope_2_PriceOfFreedom_Betrayal",
+    "PolarCap_Funnel_ElaraWaterWars": "DA_CT_PolarCap_Funnel_ElaraWaterWars",
+    "PolarCap_GlasshouseAnnex_1": "DA_CT_PolarCap_GlasshouseAnnex_1",
+    "PolarCap_KulonWrangler_1_MissingKulons": "DA_CT_PolarCap_KulonWrangler_1_MissingKulons",
+    "PolarCap_QuietusHouse_1": "DA_CT_PolarCap_QuietusHouse_1",
+    "PolarCap_RamiAtonement": "DA_CT_PolarCap_RamiAtonement",
+    "PolarCap_Tekna_1_RetreiveBody": "DA_CT_PolarCap_Tekna_1_RetreiveBody",
+    "PolarCap_Tekna_2_ProperBurial": "DA_CT_PolarCap_Tekna_2_ProperBurial",
+    "PolarCap_UnderGround1_SuppliesShortage": "DA_CT_PolarCap_UnderGround1_SuppliesShortage",
+    "PolarCap_Underground2_ResourceDelivery": "DA_CT_PolarCap_Underground2_ResourceDelivery",
+    "PolarCap_Underground3_ReadyToMove": "DA_CT_PolarCap_Underground3_ReadyToMove",
+    "PolarCap_Underground4_Safety": "DA_CT_PolarCap_Underground4_Safety",
     "Survival1_Deserters1_01": "DA_CT_Survival1_Deserters1_01",
     "Survival1_Deserters1_02": "DA_CT_Survival1_Deserters1_02",
     "Survival1_Deserters1_03": "DA_CT_Survival1_Deserters1_03",
@@ -1331,6 +1687,7 @@
     "Survival1_Kirab1_02": "DA_CT_Survival1_Kirab1_02",
     "Survival1_Kirab1_03": "DA_CT_Survival1_Kirab1_03",
     "Survival1_Kirab1_04": "DA_CT_Survival1_Kirab1_04",
+    "Survival1_Kirab1_05": "DA_CT_Survival1_Kirab1_05",
     "Survival1_Kirab2_01": "DA_CT_Survival1_Kirab2_01",
     "Survival1_Kirab2_02": "DA_CT_Survival1_Kirab2_02",
     "Survival1_Kirab2_03": "DA_CT_Survival1_Kirab2_03",
@@ -1389,12 +1746,14 @@
     "Survival1_Slavers3_03": "DA_CT_Survival1_Slavers3_03",
     "Survival1_Slavers3_04": "DA_CT_Survival1_Slavers3_04",
     "Trainer_BeneGesserit1_01": "DA_CT_Trainer_BeneGesserit1_01",
+    "Trainer_BeneGesserit1_Funnel_01": "DA_CT_Trainer_BeneGesserit1_Funnel_01",
     "Trainer_BeneGesserit2_01": "DA_CT_Trainer_BeneGesserit2_01",
     "Trainer_BeneGesserit2_02": "DA_CT_Trainer_BeneGesserit2_02",
     "Trainer_BeneGesserit2_03": "DA_CT_Trainer_BeneGesserit2_03",
     "Trainer_BeneGesserit2_04": "DA_CT_Trainer_BeneGesserit2_04",
     "Trainer_BeneGesserit2_05": "DA_CT_Trainer_BeneGesserit2_05",
     "Trainer_Mentat1_01": "DA_CT_Trainer_Mentat1_01",
+    "Trainer_Mentat1_Funnel_01": "DA_CT_Trainer_Mentat1_Funnel_01",
     "Trainer_Mentat2_01": "DA_CT_Trainer_Mentat2_01",
     "Trainer_Mentat2_02": "DA_CT_Trainer_Mentat2_02",
     "Trainer_Mentat2_02_Hark": "DA_CT_Trainer_Mentat2_02_Hark",
@@ -1405,6 +1764,7 @@
     "Trainer_Mentat2_06": "DA_CT_Trainer_Mentat2_06",
     "Trainer_Planetologist1_01": "DA_CT_Trainer_Planetologist1_01",
     "Trainer_Planetologist1_01A": "DA_CT_Trainer_Planetologist1_01A",
+    "Trainer_Planetologist1_Funnel_01": "DA_CT_Trainer_Planetologist1_Funnel_01",
     "Trainer_Planetologist2_01": "DA_CT_Trainer_Planetologist2_01",
     "Trainer_Planetologist2_02A": "DA_CT_Trainer_Planetologist2_02A",
     "Trainer_Planetologist2_03A": "DA_CT_Trainer_Planetologist2_03A",
@@ -1414,7 +1774,13 @@
     "Trainer_Planetologist2_06": "DA_CT_Trainer_Planetologist2_06",
     "Trainer_Planetologist2_07": "DA_CT_Trainer_Planetologist2_07",
     "Trainer_Planetologist2_08": "DA_CT_Trainer_Planetologist2_08",
+    "Trainer_Planetologist2_Funnel_01": "DA_CT_Trainer_Planetologist2_Funnel_01",
+    "Trainer_Planetologist2_Funnel_02": "DA_CT_Trainer_Planetologist2_Funnel_02",
+    "Trainer_Planetologist2_Funnel_03": "DA_CT_Trainer_Planetologist2_Funnel_03",
+    "Trainer_Planetologist2_Funnel_04": "DA_CT_Trainer_Planetologist2_Funnel_04",
+    "Trainer_Planetologist2_Funnel_05": "DA_CT_Trainer_Planetologist2_Funnel_05",
     "Trainer_Swordmaster1_01": "DA_CT_Trainer_Swordmaster1_01",
+    "Trainer_Swordmaster1_Funnel_01": "DA_CT_Trainer_Swordmaster1_Funnel_01",
     "Trainer_Swordmaster2_01": "DA_CT_Trainer_Swordmaster2_01",
     "Trainer_Swordmaster2_03": "DA_CT_Trainer_Swordmaster2_03",
     "Trainer_Swordmaster2_03_TleilaxuContract": "DA_CT_Trainer_Swordmaster2_03_TleilaxuContract",
@@ -1424,6 +1790,7 @@
     "Trainer_Swordmaster2_06_dummy": "DA_CT_Trainer_Swordmaster2_06_dummy",
     "Trainer_Trooper1_01": "DA_CT_Trainer_Trooper1_01",
     "Trainer_Trooper1_01A": "DA_CT_Trainer_Trooper1_01A",
+    "Trainer_Trooper1_Funnel_01": "DA_CT_Trainer_Trooper1_Funnel_01",
     "Trainer_Trooper2_01": "DA_CT_Trainer_Trooper2_01",
     "Trainer_Trooper2_02": "DA_CT_Trainer_Trooper2_02",
     "Trainer_Trooper2_03": "DA_CT_Trainer_Trooper2_03",
@@ -1588,6 +1955,7 @@
       "Skills.Attribute.Explorer3",
       "Skills.Attribute.Explorer4",
       "Skills.Attribute.Explorer5",
+      "Skills.Attribute.Explorer6",
       "Skills.Attribute.Scientist1",
       "Skills.Attribute.Scientist2",
       "Skills.Attribute.Scientist3",

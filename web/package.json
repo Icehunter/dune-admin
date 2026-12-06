@@ -70,7 +70,9 @@
   "pnpm": {
     "overrides": {
       "@internationalized/date": "3.12.2",
-      "tar@<=7.5.15": ">=7.5.16",
+      "heroui-pro": "1.0.1",
+      "cross-spawn@<7.1.1": "^7.1.1",
+      "minimatch@<11.0.10": ">=11.0.10",
       "vite@>=8.0.0 <=8.0.15": ">=8.0.16",
       "dompurify@<3.4.9": ">=3.4.9",
       "brace-expansion@<=5.0.7": ">=5.0.8",
